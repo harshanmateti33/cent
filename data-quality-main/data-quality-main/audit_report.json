@@ -1,0 +1,17 @@
+{
+  "thinker_output": {
+    "_parse_error": true,
+    "raw": ""
+  },
+  "researcher_output": {
+    "_parse_error": true,
+    "raw": ""
+  },
+  "per_metric_results": [],
+  "evaluator_output": {},
+  "errors": [
+    "Thinker: JSON parse failed \u2014 raw response stored in thinker_output.raw",
+    "Researcher: JSON parse failed \u2014 raw stored in researcher_output.raw",
+    "Evaluator: no proposed metrics from researcher."
+  ]
+}
